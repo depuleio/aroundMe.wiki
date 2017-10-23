@@ -1,6 +1,7 @@
 Welcome to Around Me Project! AroundMe is a website aiming to connect users to upcoming events occurring in their vicinity. 
 
 Front End - HTML, CSS, JavaScript 
+
 Back End - Django, Python 
 
 How the Website Works:
