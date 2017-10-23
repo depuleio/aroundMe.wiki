@@ -10,6 +10,18 @@ Back End - Django, Python
 * static: Includes CSS, image, JavaScript files 
 * templates: Includes all the HTML files for the front end development of the website 
 
+templates - 
+Homepage - base.html
+For Sign Up - signup.html
+For Log In - login.html
+Create Event - eventpage.html
+
+static - 
+css:
+accounts.css: Style for Log in + Sign up page
+eventpage.css: Style for Create Event page 
+app.css: Style for HomePage 
+
 ### To make changes/add code:
 1. Create an issue with tag - Task1/Task2..
 2. Create a branch on GitHub forked off Develop Branch
