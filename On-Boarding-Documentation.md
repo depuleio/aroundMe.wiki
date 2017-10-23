@@ -3,6 +3,11 @@ Welcome to Around Me Project! AroundMe is a website aiming to connect users to u
 Front End - HTML, CSS, JavaScript 
 Back End - Django, Python 
 
+How the Website Works:
+- User is able to Sign up using his/her Buffalo email
+- After signing up, user can create event 
+- Once event is created, it should pop up on the main webpage 
+
 ### AboutMe Repository:
 * accounts: Includes files/documentation related to creating users 
 * boards: Includes files/documentation related to events 
