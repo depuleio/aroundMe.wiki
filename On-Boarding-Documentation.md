@@ -1,4 +1,4 @@
-Welcome to Around Me Project! AroundMe is a website aiming to connect users to upcoming events occurring in their vicinity. 
+Welcome to **Around Me Project! **AroundMe is a website aiming to connect users to upcoming events occurring in their vicinity. 
 
 Front End - HTML, CSS, JavaScript 
 Back End - Django, Python 
@@ -10,7 +10,7 @@ Back End - Django, Python
 * static: Includes CSS, image, JavaScript files 
 * templates: Includes all the HTML files for the front end development of the website 
 
-To make changes/add code:
+### To make changes/add code:
 1. Create an issue with tag - Task1/Task2..
 2. Create a branch on GitHub forked off Develop Branch
 3. Go on local machine, git fetch on Terminal (Assuming repository is already cloned) -> git checkout -> begin editing code 
