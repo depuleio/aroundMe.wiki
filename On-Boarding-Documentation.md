@@ -4,7 +4,7 @@ Front End - HTML, CSS, JavaScript
 
 Back End - Django, Python 
 
-How the Website Works:
+### How the Website Works:
 - User is able to Sign up using his/her Buffalo email
 - After signing up, user can create event 
 - Once event is created, it should pop up on the main webpage 
