@@ -4,11 +4,11 @@ Front End - HTML, CSS, JavaScript
 Back End - Django, Python 
 
 ### AboutMe Repository:
-**accounts: **Includes files/documentation related to creating users 
-**boards:** Includes files/documentation related to events 
-**myproject:** Includes all links connecting the entire website 
-**static:** Includes CSS, image, JavaScript files 
-**templates:** Includes all the HTML files for the front end development of the website 
+accounts: Includes files/documentation related to creating users 
+boards: Includes files/documentation related to events 
+myproject: Includes all links connecting the entire website 
+static: Includes CSS, image, JavaScript files 
+templates: Includes all the HTML files for the front end development of the website 
 
 To make changes/add code:
 1. Create an issue with tag - Task1/Task2..
